@@ -38,7 +38,7 @@ MoneyWise stores data locally in the user's browser. No login is required.
 
 Created for the IAIB 2026 Financial Literacy challenge.
 
-##Tools and Technologies Used
+## Tools and Technologies Used
 
 - HTML, CSS and JavaScript – Building the application.
 - ChatGPT (OpenAI) – AI assistance for code generation, debugging, feature development, improvements and documentation.
